@@ -21,6 +21,7 @@
 
 ## 🪐 About
 
+
 **Black Hole Simulator** is a scientific visualization project dedicated to exploring black holes and the extreme physical phenomena surrounding them.
 
 The project brings together mathematical models, computational algorithms, and interactive 3D graphics to illustrate how gravity affects light, matter, and spacetime.
