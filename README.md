@@ -38,6 +38,7 @@ Black holes can form through the gravitational collapse of massive stars. Much l
 
 Despite their name, black holes are not simply cosmic vacuum cleaners. At sufficiently large distances, their gravitational influence behaves like that of any other object with the same mass.
 
+
 ### The Event Horizon
 
 The event horizon is the boundary beyond which escaping to the outside Universe is impossible.
